@@ -2,11 +2,14 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 50px;
 }
 .explore-menu h1{
   font-size: larger;
   font-weight: bolder;
-  color: #262626;
+  color: #808080;
 }
 .explore-menu-text{
   color: #808080;
